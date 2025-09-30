@@ -1,5 +1,13 @@
-# Vue 3 + Vite
+# Question 1~5
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+[練習題目](https://docs.google.com/document/d/1XyRH1zndzloFnqmqGIFbCuMgXos8VtwordlY6XDWDpY/edit?tab=t.0#heading=h.v22h34s0bjmx)
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+Q1. 設計一個程式，使用者可以輸入今天想喝的飲料，然後輸出「好的，今天喝[飲料名 ]！」
+
+Q2. 設計一個程式，接受使用者輸入今天想吃的早餐（例如「三明治」或「粥」），然後輸出「好的，今天早餐吃[輸入的早餐 ]！」。
+
+Q3. 設計一個程式，接受使用者輸入起床時間（例如「7」或「8」），如果時間早於或等於 8 點，輸出「早起的鬧鐘已設定！」；否則，輸出「晚起的鬧鐘已設定！請確保有足夠睡眠。」
+
+Q4. 設計一個程式，接受使用者輸入三個今日行程（每次輸入一個），將這些行程儲存並依序輸出，格式為「今日行程：1. [行程 1]，2. [行程 2]，3. [行程 3]」。
+
+Q5. 設計一個程式，接受使用者輸入家庭成員數量（假設最多 5 人），然後逐一輸入每個成員的名字及他們今天是否願意做家務（輸入「是」或「否」）。程式輸出願意做家務的成員清單，格式為「今天做家務的人： [名字 1], [名字 2], ...」。如果沒有人願意，輸出「今天沒有人願意做家務！」。
